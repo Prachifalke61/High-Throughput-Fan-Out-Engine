@@ -1,0 +1,11 @@
+customer_id,name,email,amount,currency,status
+CUST001,John Doe,john@example.com,150.50,USD,completed
+CUST002,Jane Smith,jane@example.com,250.75,EUR,completed
+CUST003,Bob Johnson,bob@example.com,99.99,GBP,pending
+CUST004,Alice Brown,alice@example.com,500.00,USD,completed
+CUST005,Charlie Wilson,charlie@example.com,175.25,CAD,completed
+CUST006,Diana Lee,diana@example.com,325.50,USD,pending
+CUST007,Eva Martinez,eva@example.com,450.00,EUR,completed
+CUST008,Frank Rodriguez,frank@example.com,275.00,USD,completed
+CUST009,Grace Taylor,grace@example.com,150.00,GBP,pending
+CUST010,Henry Anderson,henry@example.com,600.00,USD,completed

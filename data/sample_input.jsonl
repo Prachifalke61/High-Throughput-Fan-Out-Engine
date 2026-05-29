@@ -1,0 +1,10 @@
+{"customer_id": "CUST001", "name": "John Doe", "email": "john@example.com", "amount": 150.50, "currency": "USD", "status": "completed"}
+{"customer_id": "CUST002", "name": "Jane Smith", "email": "jane@example.com", "amount": 250.75, "currency": "EUR", "status": "completed"}
+{"customer_id": "CUST003", "name": "Bob Johnson", "email": "bob@example.com", "amount": 99.99, "currency": "GBP", "status": "pending"}
+{"customer_id": "CUST004", "name": "Alice Brown", "email": "alice@example.com", "amount": 500.00, "currency": "USD", "status": "completed"}
+{"customer_id": "CUST005", "name": "Charlie Wilson", "email": "charlie@example.com", "amount": 175.25, "currency": "CAD", "status": "completed"}
+{"customer_id": "CUST006", "name": "Diana Lee", "email": "diana@example.com", "amount": 325.50, "currency": "USD", "status": "pending"}
+{"customer_id": "CUST007", "name": "Eva Martinez", "email": "eva@example.com", "amount": 450.00, "currency": "EUR", "status": "completed"}
+{"customer_id": "CUST008", "name": "Frank Rodriguez", "email": "frank@example.com", "amount": 275.00, "currency": "USD", "status": "completed"}
+{"customer_id": "CUST009", "name": "Grace Taylor", "email": "grace@example.com", "amount": 150.00, "currency": "GBP", "status": "pending"}
+{"customer_id": "CUST010", "name": "Henry Anderson", "email": "henry@example.com", "amount": 600.00, "currency": "USD", "status": "completed"}

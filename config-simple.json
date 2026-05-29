@@ -1,0 +1,19 @@
+{
+  "sourceFile": "data/sample_input.jsonl",
+  "sourceFormat": "jsonl",
+  "threadPoolSize": 2,
+  "queueCapacity": 100,
+  "statusUpdateIntervalSeconds": 10,
+  "maxRetries": 2,
+  "sinks": [
+    {
+      "name": "rest-api-sink",
+      "type": "REST_API",
+      "format": "json",
+      "rateLimit": 50,
+      "properties": {
+        "endpoint": "http://localhost:8080/api/records"
+      }
+    }
+  ]
+}

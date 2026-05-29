@@ -1,0 +1,50 @@
+{
+  "comments": "Configuration for CSV input with multiple sink types",
+  "sourceFile": "data/sample_input.csv",
+  "sourceFormat": "csv",
+  "threadPoolSize": 4,
+  "queueCapacity": 2000,
+  "statusUpdateIntervalSeconds": 5,
+  "maxRetries": 3,
+  "sinks": [
+    {
+      "name": "rest-api-sink",
+      "type": "REST_API",
+      "format": "json",
+      "rateLimit": 50,
+      "properties": {
+        "endpoint": "http://api.example.com/v1/records"
+      }
+    },
+    {
+      "name": "grpc-sink",
+      "type": "GRPC",
+      "format": "protobuf",
+      "rateLimit": 100,
+      "properties": {
+        "host": "grpc.example.com",
+        "port": 50051
+      }
+    },
+    {
+      "name": "message-queue-sink",
+      "type": "MESSAGE_QUEUE",
+      "format": "xml",
+      "rateLimit": 200,
+      "properties": {
+        "broker": "kafka.example.com:9092",
+        "topic": "fanout-topic"
+      }
+    },
+    {
+      "name": "db-sink",
+      "type": "WIDE_COLUMN_DB",
+      "format": "avro",
+      "rateLimit": 1000,
+      "properties": {
+        "database": "analytics_db",
+        "table": "fanout_records"
+      }
+    }
+  ]
+}

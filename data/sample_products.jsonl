@@ -1,0 +1,20 @@
+{"product_id": "P001", "product_name": "Laptop", "price": 999.99, "category": "Electronics", "stock": 50}
+{"product_id": "P002", "product_name": "Mouse", "price": 29.99, "category": "Electronics", "stock": 500}
+{"product_id": "P003", "product_name": "Keyboard", "price": 79.99, "category": "Electronics", "stock": 200}
+{"product_id": "P004", "product_name": "Monitor", "price": 299.99, "category": "Electronics", "stock": 100}
+{"product_id": "P005", "product_name": "Desk Chair", "price": 199.99, "category": "Furniture", "stock": 75}
+{"product_id": "P006", "product_name": "Standing Desk", "price": 399.99, "category": "Furniture", "stock": 40}
+{"product_id": "P007", "product_name": "Lamp", "price": 49.99, "category": "Furniture", "stock": 150}
+{"product_id": "P008", "product_name": "USB Cable", "price": 9.99, "category": "Accessories", "stock": 1000}
+{"product_id": "P009", "product_name": "HDMI Cable", "price": 14.99, "category": "Accessories", "stock": 800}
+{"product_id": "P010", "product_name": "Power Bank", "price": 59.99, "category": "Electronics", "stock": 250}
+{"product_id": "P011", "product_name": "Headphones", "price": 149.99, "category": "Electronics", "stock": 300}
+{"product_id": "P012", "product_name": "Speaker", "price": 199.99, "category": "Electronics", "stock": 200}
+{"product_id": "P013", "product_name": "Microphone", "price": 99.99, "category": "Electronics", "stock": 120}
+{"product_id": "P014", "product_name": "Webcam", "price": 79.99, "category": "Electronics", "stock": 180}
+{"product_id": "P015", "product_name": "External HDD", "price": 89.99, "category": "Electronics", "stock": 250}
+{"product_id": "P016", "product_name": "SSD 1TB", "price": 129.99, "category": "Electronics", "stock": 300}
+{"product_id": "P017", "product_name": "Desk Pad", "price": 24.99, "category": "Accessories", "stock": 400}
+{"product_id": "P018", "product_name": "Phone Stand", "price": 19.99, "category": "Accessories", "stock": 600}
+{"product_id": "P019", "product_name": "Laptop Stand", "price": 39.99, "category": "Accessories", "stock": 350}
+{"product_id": "P020", "product_name": "Cooling Pad", "price": 44.99, "category": "Accessories", "stock": 280}

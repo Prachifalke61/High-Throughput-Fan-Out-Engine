@@ -1,0 +1,61 @@
+# Maven
+target/
+pom.xml.tag
+pom.xml.releaseBackup
+pom.xml.versionsBackup
+pom.xml.next
+release.properties
+dependency-reduced-pom.xml
+.flattened-pom.xml
+
+# IDE
+.idea/
+*.iml
+*.iws
+*.ipr
+.project
+.classpath
+.c9/
+*.launch
+.settings/
+*.sublime-workspace
+.vscode/
+*.code-workspace
+
+# OS
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# Logs
+logs/
+*.log
+*.log.*
+
+# Compiled
+*.class
+*.classPath
+*.jar (except intentional ones)
+*.war
+*.ear
+*.zip
+*.tar.gz
+*.rar
+
+# Run configuration
+*.pid
+*.seed
+
+# Temporary/Build
+.gradle
+build/
+dist/
+bin/
+
+# Data files
+data/*.large
+data/*.tmp
